@@ -1,0 +1,2 @@
+Welcome to the Praise3 wiki!
+It is a web page for your Team to make praise to the colleagues for his helping , his good performance , his......It just make people focus more on the advantages of the person around them .
